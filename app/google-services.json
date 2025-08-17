@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "671444649286",
+    "project_id": "entrevistas-60ec4",
+    "storage_bucket": "entrevistas-60ec4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:671444649286:android:f4cfd8c0971da992eb5147",
+        "android_client_info": {
+          "package_name": "com.examen.entrevistas"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAxzhJPsC4nm0jfHqEbT0e0uqgiNB2tZFI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

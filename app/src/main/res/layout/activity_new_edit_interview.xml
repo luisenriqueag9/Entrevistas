@@ -1,0 +1,114 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/colorBackground">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Imagen de entrevista -->
+        <ImageView
+            android:id="@+id/imgPreview"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:scaleType="centerCrop"
+            android:src="@android:drawable/ic_menu_report_image"
+            android:background="@drawable/card_bg" />
+
+
+        <Button
+            android:id="@+id/btnElegirImagen"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Elegir imagen"
+            android:layout_marginTop="8dp"/>
+
+        <Button
+            android:id="@+id/btnTomarFoto"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tomar foto"
+            android:layout_marginTop="6dp"/>
+
+
+        <!-- IdOrden -->
+        <EditText
+            android:id="@+id/etIdOrden"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="IdOrden"
+            android:inputType="number" />
+
+        <!-- Descripción -->
+        <EditText
+            android:id="@+id/etDescripcion"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Descripción"
+            android:inputType="textMultiLine" />
+
+        <!-- Periodista -->
+        <EditText
+            android:id="@+id/etPeriodista"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Periodista"
+            android:inputType="textPersonName" />
+
+        <!-- Fecha -->
+        <Button
+            android:id="@+id/btnFecha"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Elegir fecha"
+            android:layout_marginTop="8dp" />
+
+        <TextView
+            android:id="@+id/tvFecha"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Sin fecha seleccionada"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- Botones para audio -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="8dp">
+
+            <Button
+                android:id="@+id/btnGrabar"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Grabar audio" />
+
+            <Button
+                android:id="@+id/btnDetener"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Detener"
+                android:layout_marginStart="12dp"/>
+
+            <TextView
+                android:id="@+id/tvTimer"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="00:00"
+                android:textStyle="bold"
+                android:layout_marginTop="6dp"/>
+
+        </LinearLayout>
+
+        <!-- Guardar -->
+        <Button
+            android:id="@+id/btnGuardar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Guardar"
+            android:layout_marginTop="16dp"/>
+    </LinearLayout>
+</ScrollView>
